@@ -2,7 +2,7 @@
 
 HighThrive admin dashboard for Skool member management, Zapier automation, and Supabase-backed data.
 
-**Live site:** https://recillagimson.github.io/lgf-skool-automation/
+**Live site:** https://cr1spdotcom.github.io/lgf-skool-autos/
 
 ## Quick deploy
 
