@@ -1,5 +1,5 @@
 import { useState } from "react";
-import logo from "../../assets/logo.png";
+import logo from "../../assets/logo.svg";
 
 const VALID_ADMIN_EMAIL = "rhon@letsgetfunded.com";
 
